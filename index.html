@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Caderno de Bolos da Vó Tereza – Área de acesso</title>
+    <meta name="description"
+        content="Acesse suas 500 receitas de bolos sem açúcar, glúten e lactose. Área exclusiva para membros.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <a href="#" class="logo">
+                    🍰
+                    <span>Bolos da Vó Tereza</span>
+                </a>
+                <span class="header-tag">Área de acesso</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-badge">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                </svg>
+                <span>Acesso liberado</span>
+            </div>
+            <h1>Seu caderno de 500 bolos está aqui</h1>
+            <p>Receitas sem açúcar, glúten e lactose. Você tem acesso a uma receita grátis para experimentar. Para
+                liberar tudo, fale conosco.</p>
+        </div>
+    </section>
+
+    <!-- Stats -->
+    <section class="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <span class="stat-number">500</span>
+                    <span class="stat-label">Bolos</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-number">1</span>
+                    <span class="stat-label">Liberada</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-number">3</span>
+                    <span class="stat-label">Bônus</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Free Recipe -->
+    <section class="section-free">
+        <div class="container">
+            <div class="section-label">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                    <polyline points="7,10 12,15 17,10" />
+                    <line x1="12" y1="15" x2="12" y2="3" />
+                </svg>
+                <span>Sua receita grátis</span>
+            </div>
+
+            <div class="free-card" id="freeRecipe">
+                <div class="free-card-image">
+                    <img src="images/bolo_cenoura.png" alt="Bolo de cenoura com cobertura de chocolate">
+                </div>
+                <div class="free-card-content">
+                    <span class="free-card-tag">Liberada</span>
+                    <h3>Bolo de cenoura com cobertura de chocolate</h3>
+                    <p>Sem açúcar, glúten e lactose. O clássico brasileiro em versão saudável. Cobertura cremosa
+                        irresistível.</p>
+                    <div class="free-card-meta">
+                        <div class="meta-item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10" />
+                                <polyline points="12,6 12,12 16,14" />
+                            </svg>
+                            <span>35 min</span>
+                        </div>
+                        <div class="meta-item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 12h-4l-3 9L9 3l-3 9H2" />
+                            </svg>
+                            <span>Fácil</span>
+                        </div>
+                    </div>
+                    <button class="btn-primary" onclick="openRecipeModal()">
+                        <span>Ver receita completa</span>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="5" y1="12" x2="19" y2="12" />
+                            <polyline points="12,5 19,12 12,19" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="section-categories">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-label dark">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="3" y="3" width="7" height="7" />
+                        <rect x="14" y="3" width="7" height="7" />
+                        <rect x="14" y="14" width="7" height="7" />
+                        <rect x="3" y="14" width="7" height="7" />
+                    </svg>
+                    <span>500 receitas divididas em categorias</span>
+                </div>
+            </div>
+
+            <div class="categories-grid">
+                <!-- Bolos Recheados -->
+                <div class="category-card locked" onclick="openLockedModal('100 Bolos recheados')">
+                    <div class="category-image">
+                        <img src="images/bolos_recheados.png" alt="Bolos recheados">
+                        <div class="lock-overlay">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
+                                <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="category-info">
+                        <h4>Bolos recheados</h4>
+                        <span class="category-count">100 receitas</span>
+                    </div>
+                </div>
+
+                <!-- Bolos de Frutas -->
+                <div class="category-card locked" onclick="openLockedModal('100 Bolos de frutas')">
+                    <div class="category-image">
+                        <img src="images/bolos_frutas.png" alt="Bolos de frutas">
+                        <div class="lock-overlay">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
+                                <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="category-info">
+                        <h4>Bolos de frutas</h4>
+                        <span class="category-count">100 receitas</span>
+                    </div>
+                </div>
+
+                <!-- Bolos Clássicos -->
+                <div class="category-card locked" onclick="openLockedModal('100 Bolos clássicos')">
+                    <div class="category-image">
+                        <img src="images/bolos_classicos.png" alt="Bolos clássicos">
+                        <div class="lock-overlay">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
+                                <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="category-info">
+                        <h4>Bolos clássicos</h4>
+                        <span class="category-count">100 receitas</span>
+                    </div>
+                </div>
+
+                <!-- Bolos de Festa -->
+                <div class="category-card locked" onclick="openLockedModal('100 Bolos de festa')">
+                    <div class="category-image">
+                        <img src="images/bolos_festa.png" alt="Bolos de festa">
+                        <div class="lock-overlay">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
+                                <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="category-info">
+                        <h4>Bolos de festa</h4>
+                        <span class="category-count">100 receitas</span>
+                    </div>
+                </div>
+
+                <!-- Bolos Gelados -->
+                <div class="category-card locked" onclick="openLockedModal('100 Bolos gelados')">
+                    <div class="category-image">
+                        <img src="images/bolos_gelados.png" alt="Bolos gelados">
+                        <div class="lock-overlay">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
+                                <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="category-info">
+                        <h4>Bolos gelados</h4>
+                        <span class="category-count">100 receitas</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bonus Section -->
+    <section class="section-bonus">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-label">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M20 12v10H4V12" />
+                        <path d="M2 7h20v5H2z" />
+                        <path d="M12 22V7" />
+                        <path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z" />
+                        <path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z" />
+                    </svg>
+                    <span>3 bônus inclusos</span>
+                </div>
+                <p class="section-description">Além dos 500 bolos, você recebe mais 150 receitas extras de bônus.</p>
+            </div>
+
+            <div class="bonus-grid">
+                <!-- Salgados Fit -->
+                <div class="bonus-card locked" onclick="openLockedModal('Salgados fit - 50 receitas')">
+                    <div class="bonus-image">
+                        <img src="images/salgados_fit.png" alt="Salgados fit">
+                        <div class="lock-overlay">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
+                                <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="bonus-info">
+                        <span class="bonus-tag">Bônus 1</span>
+                        <h4>Salgados fit</h4>
+                        <p>50 receitas de salgados saudáveis</p>
+                    </div>
+                </div>
+
+                <!-- Docinhos Fit -->
+                <div class="bonus-card locked" onclick="openLockedModal('Docinhos fit - 50 receitas')">
+                    <div class="bonus-image">
+                        <img src="images/docinhos_fit.png" alt="Docinhos fit">
+                        <div class="lock-overlay">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
+                                <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="bonus-info">
+                        <span class="bonus-tag">Bônus 2</span>
+                        <h4>Docinhos fit</h4>
+                        <p>50 receitas de doces de festa</p>
+                    </div>
+                </div>
+
+                <!-- Pães sem Glúten -->
+                <div class="bonus-card locked" onclick="openLockedModal('Pães sem glúten - 50 receitas')">
+                    <div class="bonus-image">
+                        <img src="images/paes_sem_gluten.png" alt="Pães sem glúten">
+                        <div class="lock-overlay">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
+                                <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="bonus-info">
+                        <span class="bonus-tag">Bônus 3</span>
+                        <h4>Pães sem glúten</h4>
+                        <p>50 receitas de pães saudáveis</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section-cta">
+        <div class="container">
+            <div class="cta-card">
+                <div class="cta-content">
+                    <h3>Libere acesso completo</h3>
+                    <p>500 bolos + 3 bônus. Fale conosco no WhatsApp para desbloquear todas as receitas agora mesmo.</p>
+                </div>
+                <a href="https://wa.me/5541987454606?text=Olá! Quero liberar o acesso completo ao Caderno de Bolos da Vó Tereza."
+                    class="btn-whatsapp" target="_blank">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+                    </svg>
+                    <span>Liberar acesso no WhatsApp</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>Caderno de Bolos da Vó Tereza. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Recipe Modal -->
+    <div class="modal" id="recipeModal">
+        <div class="modal-backdrop" onclick="closeRecipeModal()"></div>
+        <div class="modal-container">
+            <div class="modal-header">
+                <h3>Bolo de cenoura com cobertura de chocolate</h3>
+                <button class="modal-close" onclick="closeRecipeModal()">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="18" y1="6" x2="6" y2="18" />
+                        <line x1="6" y1="6" x2="18" y2="18" />
+                    </svg>
+                </button>
+            </div>
+            <div class="modal-body">
+                <img src="images/bolo_cenoura.png" alt="Bolo de cenoura" class="modal-image">
+
+                <div class="modal-info-bar">
+                    <div class="info-item">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10" />
+                            <polyline points="12,6 12,12 16,14" />
+                        </svg>
+                        <span>35 minutos</span>
+                    </div>
+                    <div class="info-item">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 12h-4l-3 9L9 3l-3 9H2" />
+                        </svg>
+                        <span>Fácil</span>
+                    </div>
+                    <div class="info-item">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                        </svg>
+                        <span>Sem glúten</span>
+                    </div>
+                </div>
+
+                <div class="modal-section">
+                    <h4>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2" />
+                            <rect x="9" y="3" width="6" height="4" rx="1" />
+                        </svg>
+                        Ingredientes da massa
+                    </h4>
+                    <ul class="ingredient-list">
+                        <li>3 cenouras médias (aprox. 250g)</li>
+                        <li>3 ovos</li>
+                        <li>½ xícara (chá) de óleo de coco ou óleo de girassol</li>
+                        <li>1 xícara (chá) de xilitol ou eritritol</li>
+                        <li>1 e ½ xícaras (chá) de farinha de amêndoas (ou aveia sem glúten)</li>
+                        <li>1 colher (sopa) de fermento químico em pó</li>
+                        <li>1 pitada de sal</li>
+                    </ul>
+                </div>
+
+                <div class="modal-section">
+                    <h4>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2" />
+                            <rect x="9" y="3" width="6" height="4" rx="1" />
+                        </svg>
+                        Ingredientes da cobertura
+                    </h4>
+                    <ul class="ingredient-list">
+                        <li>1 caixa (200g) de creme de leite zero lactose (ou creme de castanhas)</li>
+                        <li>3 colheres (sopa) de cacau em pó 100%</li>
+                        <li>3 colheres (sopa) de xilitol</li>
+                        <li>1 colher (sopa) de manteiga ghee (ou óleo de coco)</li>
+                    </ul>
+                </div>
+
+                <div class="modal-section">
+                    <h4>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="8" y1="6" x2="21" y2="6" />
+                            <line x1="8" y1="12" x2="21" y2="12" />
+                            <line x1="8" y1="18" x2="21" y2="18" />
+                            <line x1="3" y1="6" x2="3.01" y2="6" />
+                            <line x1="3" y1="12" x2="3.01" y2="12" />
+                            <line x1="3" y1="18" x2="3.01" y2="18" />
+                        </svg>
+                        Modo de preparo
+                    </h4>
+                    <ol class="step-list">
+                        <li>Descasque e corte as cenouras em rodelas. Coloque no liquidificador junto com os ovos, o
+                            óleo e o xilitol. Bata até formar um creme liso.</li>
+                        <li>Transfira para uma tigela e adicione a farinha de amêndoas e a pitada de sal, misturando
+                            bem.</li>
+                        <li>Acrescente o fermento e mexa delicadamente com uma espátula.</li>
+                        <li>Despeje a massa em uma forma untada e leve ao forno preaquecido a 180°C por 30 a 35 minutos
+                            ou até o palito sair limpo.</li>
+                        <li>Para a cobertura, misture em uma panela o creme de leite, o cacau, o xilitol e a manteiga
+                            ghee.</li>
+                        <li>Leve ao fogo baixo, mexendo até engrossar e formar um creme brilhante.</li>
+                        <li>Desenforme o bolo já frio e cubra com a cobertura.</li>
+                    </ol>
+                </div>
+
+                <div class="modal-tip">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="10" />
+                        <line x1="12" y1="16" x2="12" y2="12" />
+                        <line x1="12" y1="8" x2="12.01" y2="8" />
+                    </svg>
+                    <div>
+                        <strong>Dica da Vó Tereza</strong>
+                        <p>Para uma cobertura ainda mais cremosa, adicione uma colher de chá de essência de baunilha. O
+                            segredo do bolo perfeito é não abrir o forno nos primeiros 25 minutos!</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Locked Modal -->
+    <div class="modal" id="lockedModal">
+        <div class="modal-backdrop" onclick="closeLockedModal()"></div>
+        <div class="modal-container modal-small">
+            <button class="modal-close" onclick="closeLockedModal()">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="18" y1="6" x2="6" y2="18" />
+                    <line x1="6" y1="6" x2="18" y2="18" />
+                </svg>
+            </button>
+            <div class="locked-content">
+                <div class="locked-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
+                        <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+                    </svg>
+                </div>
+                <h3>Conteúdo bloqueado</h3>
+                <p class="locked-recipe-name" id="lockedRecipeName"></p>
+                <p class="locked-description">Este conteúdo faz parte do pacote completo. Fale conosco para liberar
+                    todas as 500 receitas de bolos + 3 bônus.</p>
+                <a href="https://wa.me/5541987454606?text=Olá! Quero liberar o acesso completo ao Caderno de Bolos da Vó Tereza."
+                    class="btn-whatsapp full" target="_blank">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+                    </svg>
+                    <span>Liberar acesso no WhatsApp</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- WhatsApp Float -->
+    <a href="https://wa.me/5541987454606?text=Olá! Quero liberar o acesso completo ao Caderno de Bolos da Vó Tereza."
+        class="whatsapp-float" target="_blank" aria-label="WhatsApp">
+        <svg viewBox="0 0 24 24" fill="currentColor">
+            <path
+                d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+        </svg>
+    </a>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
